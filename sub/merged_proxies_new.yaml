@@ -79,53 +79,65 @@ proxies:
   port: 19999
   server: 38.114.120.221
   type: ss
-- cipher: aes-256-gcm
+- cipher: aes-128-gcm
   name: US_United States_ss_053
+  password: nz5ZH0UdJ3ETvoF48hSwtxbp
+  port: 443
+  server: a.xstupid.com
+  type: ss
+- cipher: aes-256-gcm
+  name: US_United States_ss_054
   password: '123456'
   port: 5555
   server: 47.245.40.193
   type: ss
 - cipher: aes-256-gcm
-  name: US_United States_ss_065
+  name: US_United States_ss_064
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 149.88.106.74
   type: ss
 - cipher: aes-256-gcm
-  name: US_United States_ss_066
+  name: US_United States_ss_065
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 149.88.107.74
   type: ss
 - cipher: aes-256-gcm
-  name: US_United States_ss_067
+  name: US_United States_ss_066
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 149.88.107.47
   type: ss
 - cipher: chacha20-ietf-poly1305
-  name: US_United States_ss_068
+  name: US_United States_ss_067
   password: ijoUwfdnkz7mX4pWdkSpmEixTZCt2TRm1JDr4BSaBAWkLxYGoXBHXadFKY5D5ZfoVTwqsx46jCmEUDnQUizJDYrM7B5anhnu
   port: 42878
   server: 23.230.52.119
   type: ss
 - cipher: aes-256-gcm
-  name: US_United States_ss_069
+  name: US_United States_ss_068
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 23.150.152.38
   type: ss
 - cipher: aes-256-gcm
-  name: US_United States_ss_070
+  name: US_United States_ss_069
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 137.184.89.151
   type: ss
 - cipher: aes-256-gcm
-  name: US_United States_ss_071
+  name: US_United States_ss_070
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 38.128.66.32
+  type: ss
+- cipher: aes-256-gcm
+  name: US_United States_ss_071
+  password: pKEW8JPByTVTLtM
+  port: 443
+  server: 15.204.247.244
   type: ss
 - cipher: aes-256-gcm
   name: US_United States_ss_072
@@ -139,13 +151,7 @@ proxies:
   port: 7307
   server: 15.204.246.132
   type: ss
-- cipher: aes-256-gcm
-  name: US_United States_ss_074
-  password: faBAoD54k87UJG7
-  port: 2375
-  server: 15.204.247.124
-  type: ss
-- name: US_United States_trojan_077
+- name: US_United States_trojan_076
   network: ws
   password: ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f
   port: 8443
@@ -157,7 +163,7 @@ proxies:
     headers:
       Host: jiangjc.pages.dev
     path: /
-- name: US_United States_trojan_078
+- name: US_United States_trojan_077
   network: ws
   password: '123456'
   port: 2096
@@ -169,16 +175,53 @@ proxies:
     headers:
       Host: 321dfbc6.uir-9i6.pages.dev
     path: /
-- name: US_United States_trojan_079
+- name: US_United States_trojan_078
   password: 5931134d1cde66bf83a54acdfebe7ab2
   port: 443
   server: 47.250.84.25
   type: trojan
+- alterId: 0
+  cipher: auto
+  http-opts:
+    headers:
+      Host:
+      - down-cdn.dingtalk.com
+    method: GET
+    path:
+    - /x
+  name: US_United States_vmess_080
+  network: http
+  port: 23567
+  server: 172.245.106.236
+  skip-cert-verify: true
+  tls: false
+  type: vmess
+  udp: true
+  uuid: 94b804fa-f7f0-4105-9544-ec667c876bee
+- alpn:
+  - ''
+  alterId: '0'
+  cipher: auto
+  name: US_United States_vmess_081
+  network: ws
+  port: 443
+  server: 204.12.225.226
+  servername: avgobeat.org
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: ee716238-0808-4db5-a6be-145dab475114
+  ws-opts:
+    headers:
+      Host: avgobeat.org
+    path: /linkvws
+  xudp: true
 - alpn:
   - ''
   alterId: 0
   cipher: auto
-  name: US_United States_vmess_083
+  name: US_United States_vmess_084
   network: ws
   port: 16645
   server: r5g9m.xiaoyan.io
@@ -193,7 +236,7 @@ proxies:
     path: /
 - alterId: 0
   cipher: auto
-  name: US_United States_vmess_084
+  name: US_United States_vmess_085
   network: ws
   port: 23026
   server: 47.244.120.197
@@ -208,7 +251,7 @@ proxies:
     path: /arki
 - alterId: 0
   cipher: auto
-  name: US_United States_vmess_086
+  name: US_United States_vmess_087
   network: ws
   port: 443
   server: 47.86.90.31
@@ -228,7 +271,7 @@ proxies:
   cipher: auto
   name: US_United States_vmess_088
   network: ws
-  port: 16632
+  port: 16622
   server: b3z1a.xiaoyan.io
   skip-cert-verify: true
   tls: false
@@ -240,37 +283,19 @@ proxies:
       Host: 52083e92ea89c1568c444959bf55f937.mobgslb.tbcache.com
     path: /
 - cipher: chacha20-ietf-poly1305
-  name: US_United States_ss_091
+  name: US_United States_ss_092
   password: bf5129f1-31f5-4edf-a07a-27ec31b26c1d
   port: 2096
   server: 13.229.226.96
   type: ss
   udp: true
 - cipher: chacha20-ietf-poly1305
-  name: US_United States_ss_092
+  name: US_United States_ss_093
   password: bf5129f1-31f5-4edf-a07a-27ec31b26c1d
   port: 2096
   server: 13.250.26.48
   type: ss
   udp: true
-- alterId: 0
-  cipher: auto
-  http-opts:
-    headers:
-      Host:
-      - down-cdn.dingtalk.com
-    method: GET
-    path:
-    - /x
-  name: US_United States_vmess_094
-  network: http
-  port: 23567
-  server: 172.245.106.236
-  skip-cert-verify: true
-  tls: false
-  type: vmess
-  udp: true
-  uuid: 94b804fa-f7f0-4105-9544-ec667c876bee
 - alpn:
   - ''
   alterId: 0
@@ -318,7 +343,25 @@ proxies:
   tls: true
   skip-cert-verify: true
   udp: true
-- name: US_United States_http_144
+- alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  name: US_United States_vless_149
+  network: ws
+  packet-encoding: xudp
+  port: 443
+  server: adheres-scruple.quick-cdn.net
+  servername: adheres-scruple.quick-cdn.net
+  tls: true
+  type: vless
+  udp: true
+  uuid: 48f09fbe-7a6e-43d2-99a3-304c943f3bb4
+  ws-opts:
+    headers:
+      Host: adheres-scruple.quick-cdn.net
+    path: /ws
+  x-toolall-mihomo: true
+- name: US_United States_http_1411
   password: ''
   port: 9443
   server: 38.95.111.226
@@ -328,136 +371,72 @@ proxies:
   udp: true
   username: ''
   x-toolall-mihomo: true
-- name: US_United States_http_1425
-  password: gs4BXwT6SW
-  port: 10988
-  server: 154.26.192.123
-  type: http
-  username: fQ67Dpe5dU
-- name: US_United States_http_1430
+- name: US_United States_http_1417
+  password: 'null'
   port: 443
-  server: fan.226278.xyz
-  tls: true
-  type: http
-- name: US_United States_vless_158
-  server: 172.233.142.149
-  port: 443
-  type: vless
-  uuid: 61e3954d-0d66-4b69-b6cd-9b4fc2352303
-  tls: true
-  tfo: false
+  server: fan.365747.xyz
   skip-cert-verify: true
-  reality-opts:
-    public-key: f9D1ZzG6vP1HgjCaCIutbykWkab8VEDuitwuwaeuBgY
-    short-id: 4206512a
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
+  sni: fan.365747.xyz
+  tls: true
+  type: http
+  username: 'null'
+- name: US_United States_http_1419
+  password: ''
+  port: 443
+  server: 149.22.85.65
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: ''
+  x-toolall-mihomo: true
+- cipher: 2022-blake3-aes-128-gcm
+  name: US_United States_ss_1423
+  password: YTE1ZWU4ZTEyZjc3YmEzZA==:NjRjZGI3OTgtZWUyMS00OA==
+  plugin: gost-plugin
+  plugin-opts:
+    host: one.local
+    mode: websocket
+    mux: true
     path: /ws
-    headers:
-      Host: itunes.apple.com
-    v2ray-http-upgrade: false
+    tls: false
+  port: 80
+  server: 104.128.72.119
+  type: ss
   udp: true
-- name: US_United States_vless_1511
-  server: 107.149.82.48
-  port: 443
-  type: vless
-  uuid: 3a424eaf-1f63-4a85-8caf-a903fbb88c22
-  tls: true
-  tfo: false
-  flow: xtls-rprx-vision
-  skip-cert-verify: true
-  reality-opts:
-    public-key: JZmMksHj7k4gItNqXK-VD7-AJFk7t_JbJiBfOC5ZiTg
-    short-id: ffd2b2c83602c884
-  servername: www.17173.com
-  client-fingerprint: chrome
-  network: tcp
-  udp: true
-- name: US_United States_vless_1512
-  server: 107.148.2.17
-  port: 443
-  type: vless
-  uuid: dcbed588-dbd7-4d93-b529-4eea00aaf6cd
-  tls: true
-  tfo: false
-  flow: xtls-rprx-vision
-  skip-cert-verify: true
-  reality-opts:
-    public-key: bV_aPGlygkKzS8pTeDnO5wMSKYyPPwMD-2onTzzFj2Y
-    short-id: 8cba9f8699227340
-  servername: www.52pk.com
-  client-fingerprint: chrome
-  network: tcp
-  udp: true
-- name: US_United States_vless_1513
-  server: 172.81.96.14
-  port: 443
-  type: vless
-  uuid: 46e9a934-6a89-48c2-9832-38cfc70ea8d9
-  tls: true
-  tfo: false
-  flow: xtls-rprx-vision
-  skip-cert-verify: true
-  reality-opts:
-    public-key: L2PXlm7SPJfrbtRYr_AFKBurqhnI3K8HCRa9udBgcxw
-    short-id: 6fe1b8edbe2e29e7
-  servername: www.17173.com
-  client-fingerprint: chrome
-  network: tcp
-  udp: true
+  udp-over-tcp: true
+  udp-over-tcp-version: 2
+  x-toolall-mihomo: true
+- name: US_United States_socks5_1434
+  password: JdFlrZhqHP
+  port: 1080
+  server: 69.16.157.244
+  type: socks5
+  username: ufCobhydz4Wd
 - name: US_United States_vless_1516
-  server: 107.149.126.16
+  server: 143.203.81.123
   port: 443
   type: vless
-  uuid: 9807bb01-3d9c-4c8d-97d9-b91dbada1786
+  uuid: 777a3ec8-ace1-4bc2-a904-f1151718a2f9
   tls: true
   tfo: false
   flow: xtls-rprx-vision
   skip-cert-verify: true
   reality-opts:
-    public-key: e1beBiMjrdapDLRqDbOpKDFxJNMc6PsK4jCTNlfIOwU
-    short-id: bd4d01addd9e9d51
-  servername: www.52pk.com
+    public-key: J17gXd889eT4F0SQQZ03PFP6OTkok-2JPILHjKYkbAI
+    short-id: 82d7f9442034245c
+  servername: www.apple.com
   client-fingerprint: chrome
   network: tcp
   udp: true
-- name: US_United States_vless_1517
-  server: 107.149.188.186
+- name: US_United States_hysteria2_1517
+  server: 143.203.81.124
   port: 443
-  type: vless
-  uuid: 46e9a934-6a89-48c2-9832-38cfc70ea8d9
-  tls: true
-  tfo: false
-  flow: xtls-rprx-vision
+  type: hysteria2
+  password: RZFRJEdyQQ3JKgYhzhXjhuX1
+  auth: RZFRJEdyQQ3JKgYhzhXjhuX1
+  sni: us1.fastline0927.com
   skip-cert-verify: true
-  reality-opts:
-    public-key: 8-mXzYkKz20Ky5o_BWYYvFDBiFn6jPgG37dJ9A8c51g
-    short-id: d775f62d2182fd20
-  servername: www.52pk.com
-  client-fingerprint: chrome
-  network: tcp
-  udp: true
-- name: US_United States_vless_1520
-  server: 172.233.139.212
-  port: 443
-  type: vless
-  uuid: b21a60ef-9042-42c8-bb13-160528ea19c6
-  tls: true
-  tfo: false
-  skip-cert-verify: true
-  reality-opts:
-    public-key: bRB-Z_UOQ_sk8UFczAjrpkgKIg6cVdTNGnsyC7vAoyg
-    short-id: 7a87386b
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-    v2ray-http-upgrade: false
   udp: true
 proxy-groups:
 - name: 节点选择
@@ -475,6 +454,8 @@ proxy-groups:
   - US_United States_ss_037
   - US_United States_ss_038
   - US_United States_ss_053
+  - US_United States_ss_054
+  - US_United States_ss_064
   - US_United States_ss_065
   - US_United States_ss_066
   - US_United States_ss_067
@@ -484,32 +465,30 @@ proxy-groups:
   - US_United States_ss_071
   - US_United States_ss_072
   - US_United States_ss_073
-  - US_United States_ss_074
+  - US_United States_trojan_076
   - US_United States_trojan_077
   - US_United States_trojan_078
-  - US_United States_trojan_079
-  - US_United States_vmess_083
+  - US_United States_vmess_080
+  - US_United States_vmess_081
   - US_United States_vmess_084
-  - US_United States_vmess_086
+  - US_United States_vmess_085
+  - US_United States_vmess_087
   - US_United States_vmess_088
-  - US_United States_ss_091
   - US_United States_ss_092
-  - US_United States_vmess_094
+  - US_United States_ss_093
   - US_United States_vmess_096
   - US_United States_http_93
   - US_United States_http_99
   - US_United States_http_910
   - US_United States_http_914
-  - US_United States_http_144
-  - US_United States_http_1425
-  - US_United States_http_1430
-  - US_United States_vless_158
-  - US_United States_vless_1511
-  - US_United States_vless_1512
-  - US_United States_vless_1513
+  - US_United States_vless_149
+  - US_United States_http_1411
+  - US_United States_http_1417
+  - US_United States_http_1419
+  - US_United States_ss_1423
+  - US_United States_socks5_1434
   - US_United States_vless_1516
-  - US_United States_vless_1517
-  - US_United States_vless_1520
+  - US_United States_hysteria2_1517
 - name: 自动选择
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -526,6 +505,8 @@ proxy-groups:
   - US_United States_ss_037
   - US_United States_ss_038
   - US_United States_ss_053
+  - US_United States_ss_054
+  - US_United States_ss_064
   - US_United States_ss_065
   - US_United States_ss_066
   - US_United States_ss_067
@@ -535,32 +516,30 @@ proxy-groups:
   - US_United States_ss_071
   - US_United States_ss_072
   - US_United States_ss_073
-  - US_United States_ss_074
+  - US_United States_trojan_076
   - US_United States_trojan_077
   - US_United States_trojan_078
-  - US_United States_trojan_079
-  - US_United States_vmess_083
+  - US_United States_vmess_080
+  - US_United States_vmess_081
   - US_United States_vmess_084
-  - US_United States_vmess_086
+  - US_United States_vmess_085
+  - US_United States_vmess_087
   - US_United States_vmess_088
-  - US_United States_ss_091
   - US_United States_ss_092
-  - US_United States_vmess_094
+  - US_United States_ss_093
   - US_United States_vmess_096
   - US_United States_http_93
   - US_United States_http_99
   - US_United States_http_910
   - US_United States_http_914
-  - US_United States_http_144
-  - US_United States_http_1425
-  - US_United States_http_1430
-  - US_United States_vless_158
-  - US_United States_vless_1511
-  - US_United States_vless_1512
-  - US_United States_vless_1513
+  - US_United States_vless_149
+  - US_United States_http_1411
+  - US_United States_http_1417
+  - US_United States_http_1419
+  - US_United States_ss_1423
+  - US_United States_socks5_1434
   - US_United States_vless_1516
-  - US_United States_vless_1517
-  - US_United States_vless_1520
+  - US_United States_hysteria2_1517
 rules:
 - DOMAIN,clash.razord.top,DIRECT
 - DOMAIN,yacd.haishan.me,DIRECT
