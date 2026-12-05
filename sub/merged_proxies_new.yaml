@@ -44,12 +44,6 @@ proxies:
   server: 186.190.215.251
   type: ss
 - cipher: aes-256-gcm
-  name: US_United States_ss_026
-  password: pKEW8JPByTVTLtM
-  port: 443
-  server: 38.54.59.102
-  type: ss
-- cipher: aes-256-gcm
   name: US_United States_ss_029
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
@@ -133,25 +127,13 @@ proxies:
   port: 19999
   server: 38.128.66.32
   type: ss
-- cipher: aes-256-gcm
+- cipher: chacha20-ietf-poly1305
   name: US_United States_ss_071
-  password: pKEW8JPByTVTLtM
-  port: 443
-  server: 15.204.247.244
+  password: DZRy4Q3QH0jUGfKFl2jDCZ
+  port: 28960
+  server: 138.197.89.234
   type: ss
-- cipher: aes-256-gcm
-  name: US_United States_ss_072
-  password: kDWvXYZoTBcGkC4
-  port: 8881
-  server: 15.204.246.108
-  type: ss
-- cipher: aes-256-gcm
-  name: US_United States_ss_073
-  password: FoOiGlkAA9yPEGP
-  port: 7307
-  server: 15.204.246.132
-  type: ss
-- name: US_United States_trojan_076
+- name: US_United States_trojan_074
   network: ws
   password: ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f
   port: 8443
@@ -163,7 +145,7 @@ proxies:
     headers:
       Host: jiangjc.pages.dev
     path: /
-- name: US_United States_trojan_077
+- name: US_United States_trojan_075
   network: ws
   password: '123456'
   port: 2096
@@ -175,83 +157,27 @@ proxies:
     headers:
       Host: 321dfbc6.uir-9i6.pages.dev
     path: /
-- name: US_United States_trojan_078
+- name: US_United States_trojan_076
   password: 5931134d1cde66bf83a54acdfebe7ab2
   port: 443
   server: 47.250.84.25
   type: trojan
 - alterId: 0
   cipher: auto
-  http-opts:
-    headers:
-      Host:
-      - down-cdn.dingtalk.com
-    method: GET
-    path:
-    - /x
-  name: US_United States_vmess_080
-  network: http
-  port: 23567
-  server: 172.245.106.236
-  skip-cert-verify: true
-  tls: false
-  type: vmess
-  udp: true
-  uuid: 94b804fa-f7f0-4105-9544-ec667c876bee
-- alpn:
-  - ''
-  alterId: '0'
-  cipher: auto
-  name: US_United States_vmess_081
+  name: US_United States_vmess_079
   network: ws
-  port: 443
-  server: 204.12.225.226
-  servername: avgobeat.org
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: ee716238-0808-4db5-a6be-145dab475114
-  ws-opts:
-    headers:
-      Host: avgobeat.org
-    path: /linkvws
-  xudp: true
-- alpn:
-  - ''
-  alterId: 0
-  cipher: auto
-  name: US_United States_vmess_084
-  network: ws
-  port: 16645
-  server: r5g9m.xiaoyan.io
-  skip-cert-verify: true
-  tls: false
-  type: vmess
-  udp: true
-  uuid: 40c97604-fae8-42cb-9c65-032432047f87
-  ws-opts:
-    headers:
-      Host: 52083e92ea89c1568c444959bf55f937.mobgslb.tbcache.com
-    path: /
-- alterId: 0
-  cipher: auto
-  name: US_United States_vmess_085
-  network: ws
-  port: 23026
+  port: 36703
   server: 47.244.120.197
   skip-cert-verify: true
   tls: false
   type: vmess
   udp: true
-  uuid: b9de1bc9-baa7-41ac-86f7-ccd59695cb21
+  uuid: 45b83519-9c4f-4052-a11b-02e017b636d4
   ws-opts:
-    headers:
-      Host: 47.244.120.197
     path: /arki
 - alterId: 0
   cipher: auto
-  name: US_United States_vmess_087
+  name: US_United States_vmess_080
   network: ws
   port: 443
   server: 47.86.90.31
@@ -265,84 +191,78 @@ proxies:
     headers:
       Host: bywxdhirqkjj8xaz.v.3dns.vip
     path: /ws-vmess
-- alpn:
-  - ''
-  alterId: 0
-  cipher: auto
-  name: US_United States_vmess_088
+- name: US_United States_trojan_083
   network: ws
-  port: 16622
-  server: b3z1a.xiaoyan.io
+  password: 790c6741-ea40-4af2-99e5-8eaf193d8acc
+  port: 443
+  server: 104.21.79.17
+  skip-cert-verify: true
+  sni: wEb-50b051-Fd1a77.KInGneT7dMN.Biz.id
+  type: trojan
+  ws-opts:
+    headers:
+      Host: wEb-50b051-Fd1a77.KInGneT7dMN.Biz.id
+    path: /tr/xgIpW572ghv1vWk0aW9?ed=2560
+- alpn:
+  - http/1.1
+  name: US_United States_trojan_084
+  network: ws
+  password: vP!XvZBNdw.e*ddSgmH!
+  port: 2096
+  server: 188.114.96.3
+  skip-cert-verify: true
+  sni: n0q4XPrJ2D4X4PRCQ29L8JKCZd0.pAGES.dev
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      Host: n0q4XPrJ2D4X4PRCQ29L8JKCZd0.pAGES.dev
+    path: /tr/ZFttmjSqvda5ohOQ?ed=2560
+- alterId: 0
+  cipher: auto
+  name: US_United States_vmess_085
+  network: ws
+  port: 443
+  server: 204.12.225.226
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: ee716238-0808-4db5-a6be-145dab475114
+  ws-opts:
+    headers:
+      Host: avgobeat.org
+    path: /linkvws
+- alterId: 0
+  cipher: auto
+  http-opts:
+    headers:
+      Host:
+      - down-cdn.dingtalk.com
+    method: GET
+    path:
+    - /x
+  name: US_United States_vmess_086
+  network: http
+  port: 52080
+  server: 172.245.106.236
   skip-cert-verify: true
   tls: false
   type: vmess
   udp: true
-  uuid: 40c97604-fae8-42cb-9c65-032432047f87
-  ws-opts:
-    headers:
-      Host: 52083e92ea89c1568c444959bf55f937.mobgslb.tbcache.com
-    path: /
-- cipher: chacha20-ietf-poly1305
-  name: US_United States_ss_092
-  password: bf5129f1-31f5-4edf-a07a-27ec31b26c1d
-  port: 2096
-  server: 13.229.226.96
-  type: ss
-  udp: true
-- cipher: chacha20-ietf-poly1305
-  name: US_United States_ss_093
-  password: bf5129f1-31f5-4edf-a07a-27ec31b26c1d
-  port: 2096
-  server: 13.250.26.48
-  type: ss
-  udp: true
-- alpn:
-  - ''
-  alterId: 0
+  uuid: 069b590d-895b-4707-bf71-7c204c3f6e77
+- alterId: 1
   cipher: auto
-  name: US_United States_vmess_096
-  network: ws
-  port: 443
-  server: US032010.westmgreen.com
-  servername: US032010.westmgreen.com
-  skip-cert-verify: true
+  name: US_United States_vmess_178
+  network: tcp
+  port: 21583
+  server: 8zgztjh-g03.jp03-j7-vm0.entry.fr0528.art
+  servername: 8zgztjh-g03.jp03-j7-vm0.entry.fr0528.art
+  skip-cert-verify: false
   tls: true
   type: vmess
   udp: true
-  uuid: 9fbdc725-5523-457c-a6f6-923073237162
-  ws-opts:
-    headers:
-      Host: US032010.westmgreen.com
-    path: /wes
-- name: US_United States_http_93
-  server: 149.36.50.1
-  port: 443
-  type: http
-  password: None
-  tls: true
-  skip-cert-verify: true
-  udp: true
-- name: US_United States_http_99
-  server: 34.249.214.108
-  port: 443
-  type: http
-  tls: true
-  skip-cert-verify: true
-  udp: true
-- name: US_United States_http_910
-  server: 18.200.158.139
-  port: 443
-  type: http
-  tls: true
-  skip-cert-verify: true
-  udp: true
-- name: US_United States_http_914
-  server: 149.36.51.129
-  port: 443
-  type: http
-  tls: true
-  skip-cert-verify: true
-  udp: true
+  uuid: 9b46460c-cc69-30a9-be58-73ddd1d9dff9
+  xudp: true
 - alpn:
   - http/1.1
   client-fingerprint: chrome
@@ -360,16 +280,6 @@ proxies:
     headers:
       Host: adheres-scruple.quick-cdn.net
     path: /ws
-  x-toolall-mihomo: true
-- name: US_United States_http_1411
-  password: ''
-  port: 9443
-  server: 38.95.111.226
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: ''
   x-toolall-mihomo: true
 - name: US_United States_http_1417
   password: 'null'
@@ -447,7 +357,6 @@ proxy-groups:
   - US_United States_ss_011
   - US_United States_ss_022
   - US_United States_ss_023
-  - US_United States_ss_026
   - US_United States_ss_029
   - US_United States_ss_030
   - US_United States_ss_032
@@ -463,26 +372,17 @@ proxy-groups:
   - US_United States_ss_069
   - US_United States_ss_070
   - US_United States_ss_071
-  - US_United States_ss_072
-  - US_United States_ss_073
+  - US_United States_trojan_074
+  - US_United States_trojan_075
   - US_United States_trojan_076
-  - US_United States_trojan_077
-  - US_United States_trojan_078
+  - US_United States_vmess_079
   - US_United States_vmess_080
-  - US_United States_vmess_081
-  - US_United States_vmess_084
+  - US_United States_trojan_083
+  - US_United States_trojan_084
   - US_United States_vmess_085
-  - US_United States_vmess_087
-  - US_United States_vmess_088
-  - US_United States_ss_092
-  - US_United States_ss_093
-  - US_United States_vmess_096
-  - US_United States_http_93
-  - US_United States_http_99
-  - US_United States_http_910
-  - US_United States_http_914
+  - US_United States_vmess_086
+  - US_United States_vmess_178
   - US_United States_vless_149
-  - US_United States_http_1411
   - US_United States_http_1417
   - US_United States_http_1419
   - US_United States_ss_1423
@@ -498,7 +398,6 @@ proxy-groups:
   - US_United States_ss_011
   - US_United States_ss_022
   - US_United States_ss_023
-  - US_United States_ss_026
   - US_United States_ss_029
   - US_United States_ss_030
   - US_United States_ss_032
@@ -514,26 +413,17 @@ proxy-groups:
   - US_United States_ss_069
   - US_United States_ss_070
   - US_United States_ss_071
-  - US_United States_ss_072
-  - US_United States_ss_073
+  - US_United States_trojan_074
+  - US_United States_trojan_075
   - US_United States_trojan_076
-  - US_United States_trojan_077
-  - US_United States_trojan_078
+  - US_United States_vmess_079
   - US_United States_vmess_080
-  - US_United States_vmess_081
-  - US_United States_vmess_084
+  - US_United States_trojan_083
+  - US_United States_trojan_084
   - US_United States_vmess_085
-  - US_United States_vmess_087
-  - US_United States_vmess_088
-  - US_United States_ss_092
-  - US_United States_ss_093
-  - US_United States_vmess_096
-  - US_United States_http_93
-  - US_United States_http_99
-  - US_United States_http_910
-  - US_United States_http_914
+  - US_United States_vmess_086
+  - US_United States_vmess_178
   - US_United States_vless_149
-  - US_United States_http_1411
   - US_United States_http_1417
   - US_United States_http_1419
   - US_United States_ss_1423
