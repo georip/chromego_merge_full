@@ -44,66 +44,66 @@ proxies:
   server: 186.190.215.251
   type: ss
 - cipher: aes-256-gcm
-  name: US_United States_ss_027
+  name: US_United States_ss_026
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 23.162.152.22
   type: ss
 - cipher: aes-256-gcm
-  name: US_United States_ss_028
+  name: US_United States_ss_027
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 38.109.228.110
   type: ss
 - cipher: aes-256-gcm
-  name: US_United States_ss_030
+  name: US_United States_ss_029
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 172.99.189.142
   type: ss
 - cipher: aes-256-gcm
-  name: US_United States_ss_035
+  name: US_United States_ss_034
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 142.202.51.22
   type: ss
 - cipher: aes-256-gcm
-  name: US_United States_ss_036
+  name: US_United States_ss_035
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 38.114.120.221
   type: ss
 - cipher: aes-256-gcm
-  name: US_United States_ss_051
+  name: US_United States_ss_050
   password: '123456'
   port: 5555
   server: 47.245.40.193
   type: ss
 - cipher: aes-256-gcm
-  name: US_United States_ss_067
+  name: US_United States_ss_069
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 149.88.106.74
   type: ss
 - cipher: aes-256-gcm
-  name: US_United States_ss_068
+  name: US_United States_ss_070
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 149.88.107.74
   type: ss
 - cipher: aes-256-gcm
-  name: US_United States_ss_069
+  name: US_United States_ss_071
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 149.88.107.47
   type: ss
 - cipher: chacha20-ietf-poly1305
-  name: US_United States_ss_070
+  name: US_United States_ss_072
   password: ijoUwfdnkz7mX4pWdkSpmEixTZCt2TRm1JDr4BSaBAWkLxYGoXBHXadFKY5D5ZfoVTwqsx46jCmEUDnQUizJDYrM7B5anhnu
   port: 42878
   server: 23.230.52.119
   type: ss
-- name: US_United States_trojan_073
+- name: US_United States_trojan_075
   network: ws
   password: '123456'
   port: 2096
@@ -115,7 +115,7 @@ proxies:
     headers:
       Host: 321dfbc6.uir-9i6.pages.dev
     path: /
-- name: US_United States_trojan_074
+- name: US_United States_trojan_076
   network: ws
   password: ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f
   port: 8443
@@ -128,17 +128,18 @@ proxies:
       Host: jiangjc.pages.dev
     path: /
 - client-fingerprint: chrome
-  name: US_United States_trojan_075
+  name: US_United States_trojan_077
+  network: tcp
   password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
   port: 20003
   server: sclass-c2.catcat321.com
   servername: hk.catxstar.com
-  skip-cert-verify: false
+  skip-cert-verify: true
   sni: hk.catxstar.com
   tls: true
   type: trojan
   udp: true
-- name: US_United States_trojan_077
+- name: US_United States_trojan_079
   network: ws
   password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
   port: 443
@@ -150,12 +151,12 @@ proxies:
     headers:
       Host: hkk-2-8hhh.ccc3cosmo.top
     path: /images
-- name: US_United States_trojan_079
+- name: US_United States_trojan_081
   password: 5931134d1cde66bf83a54acdfebe7ab2
   port: 443
   server: 47.250.84.25
   type: trojan
-- name: US_United States_trojan_082
+- name: US_United States_trojan_083
   network: ws
   password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
   port: 443
@@ -167,49 +168,94 @@ proxies:
     headers:
       Host: uuu-2-8uuu.ccc3cosmo.top
     path: /images
-- alterId: 1
-  cipher: auto
-  name: US_United States_vmess_083
-  network: tcp
-  port: 28787
-  server: uwz9g-g05.jp07-1f28-vm0.entry.fr0307a.art
-  skip-cert-verify: false
-  tls: false
-  type: vmess
-  udp: true
-  uuid: d4b889ad-dd2e-39ee-ba1a-05821751bb3a
-  xudp: true
-- alterId: 0
-  cipher: auto
-  name: US_United States_vmess_087
-  network: ws
-  port: 23026
-  server: 47.244.120.197
-  skip-cert-verify: true
-  tls: false
-  type: vmess
-  udp: true
-  uuid: b9de1bc9-baa7-41ac-86f7-ccd59695cb21
-  ws-opts:
-    headers:
-      Host: 47.244.120.197
-    path: /arki
-- alterId: 0
-  cipher: auto
-  name: US_United States_vmess_088
-  network: ws
+- name: US_United States_trojan_084
+  password: V_PzBLuAVI339iLj3pn7Opbd
   port: 443
-  server: 47.86.90.31
-  servername: bywxdhirqkjj8xaz.v.3dns.vip
+  server: starlink-de1.251313.xyz
   skip-cert-verify: true
-  tls: true
-  type: vmess
+  sni: www.cloudflare.com
+  type: trojan
   udp: true
-  uuid: 234a8041-2b4d-44a3-a8d8-523cbfd58dc4
-  ws-opts:
-    headers:
-      Host: bywxdhirqkjj8xaz.v.3dns.vip
-    path: /ws-vmess
+- name: US_United States_trojan_086
+  password: V_PzBLuAVI339iLj3pn7Opbd
+  port: 443
+  server: starlink-it1.251313.xyz
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  type: trojan
+  udp: true
+- name: US_United States_trojan_087
+  password: V_PzBLuAVI339iLj3pn7Opbd
+  port: 443
+  server: starlink-jp5.1card.cc
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  type: trojan
+  udp: true
+- name: US_United States_trojan_088
+  password: V_PzBLuAVI339iLj3pn7Opbd
+  port: 443
+  server: starlink-kr1.251313.xyz
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  type: trojan
+  udp: true
+- name: US_United States_trojan_089
+  password: V_PzBLuAVI339iLj3pn7Opbd
+  port: 443
+  server: starlink-kr2.251313.xyz
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  type: trojan
+  udp: true
+- name: US_United States_trojan_090
+  password: V_PzBLuAVI339iLj3pn7Opbd
+  port: 14443
+  server: starlink-sg1.6send.com
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  type: trojan
+  udp: true
+- name: US_United States_trojan_091
+  password: V_PzBLuAVI339iLj3pn7Opbd
+  port: 443
+  server: starlink-sg8.6send.com
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  type: trojan
+  udp: true
+- name: US_United States_trojan_092
+  password: V_PzBLuAVI339iLj3pn7Opbd
+  port: 443
+  server: starlink-us2.6send.com
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  type: trojan
+  udp: true
+- name: US_United States_trojan_093
+  password: V_PzBLuAVI339iLj3pn7Opbd
+  port: 443
+  server: starlink-us5.6send.com
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  type: trojan
+  udp: true
+- name: US_United States_trojan_094
+  password: V_PzBLuAVI339iLj3pn7Opbd
+  port: 443
+  server: starlink-us8.6send.com
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  type: trojan
+  udp: true
+- name: US_United States_trojan_095
+  password: V_PzBLuAVI339iLj3pn7Opbd
+  port: 443
+  server: starlink-us7.6send.com
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  type: trojan
+  udp: true
 - alterId: 0
   cipher: auto
   http-opts:
@@ -219,7 +265,7 @@ proxies:
     method: GET
     path:
     - /x
-  name: US_United States_vmess_091
+  name: US_United States_vmess_096
   network: http
   port: 23567
   server: 172.245.106.236
@@ -234,16 +280,6 @@ proxies:
   server: 144.225.47.8
   type: socks5
   username: Tek2x6av
-- name: US_United States_http_1421
-  password: ''
-  port: 443
-  server: 149.88.21.129
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: ''
-  x-toolall-mihomo: true
 - name: US_United States_http_1422
   password: ''
   port: 9443
@@ -321,28 +357,35 @@ proxy-groups:
   - US_United States_ss_011
   - US_United States_ss_020
   - US_United States_ss_021
+  - US_United States_ss_026
   - US_United States_ss_027
-  - US_United States_ss_028
-  - US_United States_ss_030
+  - US_United States_ss_029
+  - US_United States_ss_034
   - US_United States_ss_035
-  - US_United States_ss_036
-  - US_United States_ss_051
-  - US_United States_ss_067
-  - US_United States_ss_068
+  - US_United States_ss_050
   - US_United States_ss_069
   - US_United States_ss_070
-  - US_United States_trojan_073
-  - US_United States_trojan_074
+  - US_United States_ss_071
+  - US_United States_ss_072
   - US_United States_trojan_075
+  - US_United States_trojan_076
   - US_United States_trojan_077
   - US_United States_trojan_079
-  - US_United States_trojan_082
-  - US_United States_vmess_083
-  - US_United States_vmess_087
-  - US_United States_vmess_088
-  - US_United States_vmess_091
+  - US_United States_trojan_081
+  - US_United States_trojan_083
+  - US_United States_trojan_084
+  - US_United States_trojan_086
+  - US_United States_trojan_087
+  - US_United States_trojan_088
+  - US_United States_trojan_089
+  - US_United States_trojan_090
+  - US_United States_trojan_091
+  - US_United States_trojan_092
+  - US_United States_trojan_093
+  - US_United States_trojan_094
+  - US_United States_trojan_095
+  - US_United States_vmess_096
   - US_United States_socks5_1419
-  - US_United States_http_1421
   - US_United States_http_1422
   - US_United States_socks5_1423
   - US_United States_http_1435
@@ -359,28 +402,35 @@ proxy-groups:
   - US_United States_ss_011
   - US_United States_ss_020
   - US_United States_ss_021
+  - US_United States_ss_026
   - US_United States_ss_027
-  - US_United States_ss_028
-  - US_United States_ss_030
+  - US_United States_ss_029
+  - US_United States_ss_034
   - US_United States_ss_035
-  - US_United States_ss_036
-  - US_United States_ss_051
-  - US_United States_ss_067
-  - US_United States_ss_068
+  - US_United States_ss_050
   - US_United States_ss_069
   - US_United States_ss_070
-  - US_United States_trojan_073
-  - US_United States_trojan_074
+  - US_United States_ss_071
+  - US_United States_ss_072
   - US_United States_trojan_075
+  - US_United States_trojan_076
   - US_United States_trojan_077
   - US_United States_trojan_079
-  - US_United States_trojan_082
-  - US_United States_vmess_083
-  - US_United States_vmess_087
-  - US_United States_vmess_088
-  - US_United States_vmess_091
+  - US_United States_trojan_081
+  - US_United States_trojan_083
+  - US_United States_trojan_084
+  - US_United States_trojan_086
+  - US_United States_trojan_087
+  - US_United States_trojan_088
+  - US_United States_trojan_089
+  - US_United States_trojan_090
+  - US_United States_trojan_091
+  - US_United States_trojan_092
+  - US_United States_trojan_093
+  - US_United States_trojan_094
+  - US_United States_trojan_095
+  - US_United States_vmess_096
   - US_United States_socks5_1419
-  - US_United States_http_1421
   - US_United States_http_1422
   - US_United States_socks5_1423
   - US_United States_http_1435
