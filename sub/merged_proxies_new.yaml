@@ -61,22 +61,8 @@ proxies:
     path: /ws?ip=147.90.14.132:443
     headers:
       Host: app-base-njw3ky.pages.dev
-- name: US_United States_vmess_162
-  server: 64.204.147.197
-  type: vmess
-  country: 🇺🇸US
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  http-opts: {}
-  h2-opts: {}
-  tls: true
-  skip-cert-verify: true
-  delay: 2270
 - name: US_United States_vmess_163
-  server: 173.232.182.114
+  server: 76.9.109.42
   type: vmess
   country: 🇺🇸US
   port: 11371
@@ -88,35 +74,7 @@ proxies:
   h2-opts: {}
   tls: true
   skip-cert-verify: true
-  delay: 723
-- name: US_United States_vmess_164
-  server: 76.9.109.15
-  type: vmess
-  country: 🇺🇸US
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  http-opts: {}
-  h2-opts: {}
-  tls: true
-  skip-cert-verify: true
-  delay: 1017
-- name: US_United States_vmess_165
-  server: 40.27.216.35
-  type: vmess
-  country: 🇺🇸US
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  http-opts: {}
-  h2-opts: {}
-  tls: true
-  skip-cert-verify: true
-  delay: 2794
+  delay: 2439
 proxy-groups:
 - name: 节点选择
   type: select
@@ -125,10 +83,7 @@ proxy-groups:
   - DIRECT
   - US_United States_vless_121
   - US_United States_vless_122
-  - US_United States_vmess_162
   - US_United States_vmess_163
-  - US_United States_vmess_164
-  - US_United States_vmess_165
 - name: 自动选择
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -137,10 +92,7 @@ proxy-groups:
   proxies:
   - US_United States_vless_121
   - US_United States_vless_122
-  - US_United States_vmess_162
   - US_United States_vmess_163
-  - US_United States_vmess_164
-  - US_United States_vmess_165
 rules:
 - DOMAIN,clash.razord.top,DIRECT
 - DOMAIN,yacd.haishan.me,DIRECT
