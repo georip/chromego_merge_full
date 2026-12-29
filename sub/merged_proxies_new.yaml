@@ -25,63 +25,7 @@ dns:
     ipcidr:
     - 240.0.0.0/4
 proxies:
-- type: vless
-  name: US_United States_vless_121
-  server: 130.17.13.115
-  port: 443
-  uuid: 92e8d9dc-8e3b-4f81-a278-d18c6bf1b962
-  udp: true
-  tls: true
-  servername: app-base-njw3ky.pages.dev
-  sni: app-base-njw3ky.pages.dev
-  skip-cert-verify: true
-  alpn:
-  - http/1.1
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws?ip=130.17.13.115:443
-    headers:
-      Host: app-base-njw3ky.pages.dev
-- type: vless
-  name: US_United States_vless_122
-  server: 147.90.14.132
-  port: 443
-  uuid: 92e8d9dc-8e3b-4f81-a278-d18c6bf1b962
-  udp: true
-  tls: true
-  servername: app-base-njw3ky.pages.dev
-  sni: app-base-njw3ky.pages.dev
-  skip-cert-verify: true
-  alpn:
-  - http/1.1
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws?ip=147.90.14.132:443
-    headers:
-      Host: app-base-njw3ky.pages.dev
 - name: US_United States_vless_152
-  server: 172.233.129.172
-  port: 443
-  type: vless
-  uuid: 40a4b915-5e6f-4316-9bb1-e899f30608e3
-  tls: true
-  tfo: false
-  skip-cert-verify: true
-  reality-opts:
-    public-key: LWfC_chpo4uDtzJ9VVnuTcf6zTzWKx-LCJAE2Ltl7h4
-    short-id: 5818adc3
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-    v2ray-http-upgrade: false
-  udp: true
-- name: US_United States_vless_153
   server: 172.235.51.71
   port: 443
   type: vless
@@ -101,7 +45,7 @@ proxies:
       Host: itunes.apple.com
     v2ray-http-upgrade: false
   udp: true
-- name: US_United States_vless_156
+- name: US_United States_vless_154
   server: 45.63.127.213
   port: 443
   type: vless
@@ -121,7 +65,7 @@ proxies:
       Host: itunes.apple.com
     v2ray-http-upgrade: false
   udp: true
-- name: US_United States_vless_157
+- name: US_United States_vless_155
   server: 172.235.50.209
   port: 443
   type: vless
@@ -141,23 +85,7 @@ proxies:
       Host: itunes.apple.com
     v2ray-http-upgrade: false
   udp: true
-- name: US_United States_vless_158
-  server: 130.94.36.68
-  port: 443
-  type: vless
-  uuid: 1e95ba10-cae4-4ecc-b8c9-f170fb71e401
-  tls: true
-  tfo: false
-  flow: xtls-rprx-vision
-  skip-cert-verify: true
-  reality-opts:
-    public-key: G45q_rRSLtVkkIbM8Uvgrzd1P0-vctdMIXH_--H93hs
-    short-id: 5d8f27f6f68c50ed
-  servername: www.ubuntu.com
-  client-fingerprint: chrome
-  network: tcp
-  udp: true
-- name: US_United States_vless_159
+- name: US_United States_vless_156
   server: 47.254.173.61
   port: 443
   type: vless
@@ -173,123 +101,7 @@ proxies:
   client-fingerprint: chrome
   network: tcp
   udp: true
-- name: US_United States_vless_1511
-  server: hk-2.fzvip1.com
-  port: 24131
-  type: vless
-  uuid: bd596c57-76fe-4da7-8832-4fa46c67d02d
-  tls: true
-  tfo: false
-  flow: xtls-rprx-vision
-  skip-cert-verify: true
-  reality-opts:
-    public-key: mZxHSiPzHlbjaams2N3x-R9sEGjsfnQyMpR2XWg2KmU
-    short-id: '88112784'
-  servername: www.lamer.com.hk
-  client-fingerprint: chrome
-  network: tcp
-  udp: true
-- name: US_United States_vless_1513
-  server: 107.148.1.50
-  port: 443
-  type: vless
-  uuid: e44d8223-c60d-46bc-a883-582d46c10901
-  tls: true
-  tfo: false
-  flow: xtls-rprx-vision
-  skip-cert-verify: true
-  reality-opts:
-    public-key: bV_aPGlygkKzS8pTeDnO5wMSKYyPPwMD-2onTzzFj2Y
-    short-id: 8cba9f8699227340
-  servername: www.17173.com
-  client-fingerprint: chrome
-  network: tcp
-  udp: true
-- name: US_United States_vless_1514
-  server: 107.149.126.46
-  port: 443
-  type: vless
-  uuid: c5b9a993-f3f2-422d-a98c-eee34a9ed187
-  tls: true
-  tfo: false
-  flow: xtls-rprx-vision
-  skip-cert-verify: true
-  reality-opts:
-    public-key: e1beBiMjrdapDLRqDbOpKDFxJNMc6PsK4jCTNlfIOwU
-    short-id: bd4d01addd9e9d51
-  servername: www.17173.com
-  client-fingerprint: chrome
-  network: tcp
-  udp: true
-- name: US_United States_vless_1515
-  server: 172.105.239.77
-  port: 443
-  type: vless
-  uuid: 0afbb9b0-ecec-4ff2-b083-00b322a50b58
-  tls: true
-  tfo: false
-  skip-cert-verify: true
-  reality-opts:
-    public-key: YigVjZM7shZRIv-4kkLY2M8R6H5wTRgK75IPpDMPr3w
-    short-id: a7b8e87d
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-    v2ray-http-upgrade: false
-  udp: true
-- name: US_United States_vless_1518
-  server: 104.233.251.176
-  port: 443
-  type: vless
-  uuid: 6cff39a6-1e07-4cb4-b899-0059e31ca7ed
-  tls: true
-  tfo: false
-  flow: xtls-rprx-vision
-  skip-cert-verify: true
-  reality-opts:
-    public-key: v9ps4FHYtHJtJTYOdiNHhtUvllNkLVLKOnGidDvvlh4
-    short-id: 8bf0455972fa9141
-  servername: www.17173.com
-  client-fingerprint: chrome
-  network: tcp
-  udp: true
-- name: US_United States_vless_1519
-  server: 107.149.188.183
-  port: 443
-  type: vless
-  uuid: b1524e4c-fe0a-4e76-a07a-bfd8f76b839e
-  tls: true
-  tfo: false
-  flow: xtls-rprx-vision
-  skip-cert-verify: true
-  reality-opts:
-    public-key: 8-mXzYkKz20Ky5o_BWYYvFDBiFn6jPgG37dJ9A8c51g
-    short-id: d775f62d2182fd20
-  servername: www.17173.com
-  client-fingerprint: chrome
-  network: tcp
-  udp: true
-- name: US_United States_vless_1520
-  server: 104.192.82.65
-  port: 443
-  type: vless
-  uuid: 77825f08-71aa-4ddc-9890-526d3d26ce60
-  tls: true
-  tfo: false
-  flow: xtls-rprx-vision
-  skip-cert-verify: true
-  reality-opts:
-    public-key: k-AA9X2MUfS1okFJce-5Cxv8FR3Jg0WwCpM8rs8Ul1M
-    short-id: 664f6c2dcbea3b3d
-  servername: www.apple.com
-  client-fingerprint: chrome
-  network: tcp
-  udp: true
-- name: US_United States_vless_1522
+- name: US_United States_vless_157
   server: 172.233.137.94
   port: 443
   type: vless
@@ -309,20 +121,99 @@ proxies:
       Host: itunes.apple.com
     v2ray-http-upgrade: false
   udp: true
-- name: US_United States_vmess_165
-  server: 64.204.147.53
-  type: vmess
-  country: 🇺🇸US
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  http-opts: {}
-  h2-opts: {}
+- name: US_United States_vless_158
+  server: prem-n1.go-cdn.dev
+  port: 34038
+  type: vless
+  uuid: E236E279-7C1B-4A20-9AD6-DA0E067D0122
   tls: true
+  tfo: false
+  flow: xtls-rprx-vision
   skip-cert-verify: true
-  delay: 2946
+  servername: prem.pythoncdn.com
+  client-fingerprint: chrome
+  network: tcp
+  udp: true
+- name: US_United States_vless_1524
+  server: 107.148.1.50
+  port: 443
+  type: vless
+  uuid: dd9e8ec4-fa5e-426e-99e9-ee3f873cb2cc
+  tls: true
+  tfo: false
+  flow: xtls-rprx-vision
+  skip-cert-verify: true
+  reality-opts:
+    public-key: bV_aPGlygkKzS8pTeDnO5wMSKYyPPwMD-2onTzzFj2Y
+    short-id: 8cba9f8699227340
+  servername: www.17173.com
+  client-fingerprint: chrome
+  network: tcp
+  udp: true
+- name: US_United States_vless_1525
+  server: 107.149.126.51
+  port: 443
+  type: vless
+  uuid: cd5bb976-aef8-4bf5-8561-53c5fb7ab6c5
+  tls: true
+  tfo: false
+  flow: xtls-rprx-vision
+  skip-cert-verify: true
+  reality-opts:
+    public-key: e1beBiMjrdapDLRqDbOpKDFxJNMc6PsK4jCTNlfIOwU
+    short-id: bd4d01addd9e9d51
+  servername: www.17173.com
+  client-fingerprint: chrome
+  network: tcp
+  udp: true
+- name: US_United States_vless_1526
+  server: 107.149.188.208
+  port: 443
+  type: vless
+  uuid: ecf94f91-d273-44d6-aa61-b57b67668141
+  tls: true
+  tfo: false
+  flow: xtls-rprx-vision
+  skip-cert-verify: true
+  reality-opts:
+    public-key: 8-mXzYkKz20Ky5o_BWYYvFDBiFn6jPgG37dJ9A8c51g
+    short-id: d775f62d2182fd20
+  servername: www.17173.com
+  client-fingerprint: chrome
+  network: tcp
+  udp: true
+- name: US_United States_vless_1527
+  server: 129.150.32.12
+  port: 20499
+  type: vless
+  uuid: 6e1af121-e1a6-4970-8c03-541c89b02d95
+  tls: false
+  tfo: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: 129.150.32.12
+    v2ray-http-upgrade: false
+  udp: true
+- name: US_United States_vless_1529
+  server: 151.101.1.242
+  port: 443
+  type: vless
+  uuid: d2285863-72f2-4ba5-8046-21f5066877ab
+  tls: true
+  tfo: false
+  skip-cert-verify: true
+  servername: anecdotal-part.video-streams.org
+  client-fingerprint: firefox
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: anecdotal-part.video-streams.org
+    v2ray-http-upgrade: false
+  udp: true
 - name: US_United States_ss_166
   server: 142.202.48.118
   type: ss
@@ -337,23 +228,17 @@ proxy-groups:
   proxies:
   - 自动选择
   - DIRECT
-  - US_United States_vless_121
-  - US_United States_vless_122
   - US_United States_vless_152
-  - US_United States_vless_153
+  - US_United States_vless_154
+  - US_United States_vless_155
   - US_United States_vless_156
   - US_United States_vless_157
   - US_United States_vless_158
-  - US_United States_vless_159
-  - US_United States_vless_1511
-  - US_United States_vless_1513
-  - US_United States_vless_1514
-  - US_United States_vless_1515
-  - US_United States_vless_1518
-  - US_United States_vless_1519
-  - US_United States_vless_1520
-  - US_United States_vless_1522
-  - US_United States_vmess_165
+  - US_United States_vless_1524
+  - US_United States_vless_1525
+  - US_United States_vless_1526
+  - US_United States_vless_1527
+  - US_United States_vless_1529
   - US_United States_ss_166
 - name: 自动选择
   type: url-test
@@ -361,23 +246,17 @@ proxy-groups:
   interval: 300
   tolerance: 50
   proxies:
-  - US_United States_vless_121
-  - US_United States_vless_122
   - US_United States_vless_152
-  - US_United States_vless_153
+  - US_United States_vless_154
+  - US_United States_vless_155
   - US_United States_vless_156
   - US_United States_vless_157
   - US_United States_vless_158
-  - US_United States_vless_159
-  - US_United States_vless_1511
-  - US_United States_vless_1513
-  - US_United States_vless_1514
-  - US_United States_vless_1515
-  - US_United States_vless_1518
-  - US_United States_vless_1519
-  - US_United States_vless_1520
-  - US_United States_vless_1522
-  - US_United States_vmess_165
+  - US_United States_vless_1524
+  - US_United States_vless_1525
+  - US_United States_vless_1526
+  - US_United States_vless_1527
+  - US_United States_vless_1529
   - US_United States_ss_166
 rules:
 - DOMAIN,clash.razord.top,DIRECT
