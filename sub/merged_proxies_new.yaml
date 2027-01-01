@@ -6695,6 +6695,20 @@ proxies:
     path: /truth
     headers:
       Host: www.windowsmsidownloads.com
+- name: US_United States_vmess_61292
+  server: aidrivercat.org
+  port: 443
+  type: vmess
+  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /linkvws
+    headers:
+      Host: aidrivercat.org
 - name: US_United States_vmess_61296
   server: 172.64.175.213
   port: 2086
@@ -9342,16 +9356,16 @@ proxies:
   type: trojan
   password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
   skip-cert-verify: false
-- name: US_United States_ssr_62479
+- name: US_United States_ssr_62476
   server: api.meituan88.com
-  port: 2105
+  port: 37398
   type: ssr
-  cipher: aes-256-cfb
+  cipher: chacha20-ietf
   password: di15PV
   protocol: auth_aes128_md5
   obfs: tls1.2_ticket_auth
   protocol-param: ''
-  obfs-param: 87c276924.douyin.com
+  obfs-param: 99e144391.douyin.com
 - name: US_United States_ssr_62491
   server: 231103.level3.sdl-sz.com
   port: 2212
@@ -14425,6 +14439,181 @@ proxies:
   skip-cert-verify: true
   tls: true
   type: http
+- name: US_United States_vless_151
+  server: 172.235.51.71
+  port: 443
+  type: vless
+  uuid: 3c17ead6-201a-4fba-8246-6327b911a1be
+  tls: true
+  tfo: false
+  skip-cert-verify: true
+  reality-opts:
+    public-key: rzeXNEmuocvPVMnmettRsJbHQGjQGaZoH7jNw_3GUD8
+    short-id: 4bf84b30
+  servername: itunes.apple.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: itunes.apple.com
+    v2ray-http-upgrade: false
+  udp: true
+- name: US_United States_vless_152
+  server: 172.235.50.209
+  port: 443
+  type: vless
+  uuid: 1d53bb9d-5c26-4706-b067-a09df0d22578
+  tls: true
+  tfo: false
+  skip-cert-verify: true
+  reality-opts:
+    public-key: eHN-Pl9ZQX_SHlIYSUWV-YF4BHDo2d2zKRC4FPF-HTU
+    short-id: 0c2ca327
+  servername: itunes.apple.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: itunes.apple.com
+    v2ray-http-upgrade: false
+  udp: true
+- name: US_United States_vless_153
+  server: 172.233.137.94
+  port: 443
+  type: vless
+  uuid: 12977668-4261-42cb-b781-46cfa7f91689
+  tls: true
+  tfo: false
+  skip-cert-verify: true
+  reality-opts:
+    public-key: iAXj0LmuJ05ItYqh_TMhR8Neydo9yb1gP2LyPds1EBU
+    short-id: 9ff1b261
+  servername: itunes.apple.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: itunes.apple.com
+    v2ray-http-upgrade: false
+  udp: true
+- name: US_United States_vless_155
+  server: 45.76.207.73
+  port: 443
+  type: vless
+  uuid: 3783733f-8317-4d34-bee1-c600ce1033e5
+  tls: true
+  tfo: false
+  skip-cert-verify: true
+  reality-opts:
+    public-key: T2AKMLLTuRYbJaUIpWOY3DXxUAZlHFttUtmtce_jdz4
+    short-id: debe61d6
+  servername: itunes.apple.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: itunes.apple.com
+    v2ray-http-upgrade: false
+  udp: true
+- name: US_United States_vless_156
+  server: 45.76.100.165
+  port: 443
+  type: vless
+  uuid: 53427844-5ef5-4030-abbf-ec359c61e81d
+  tls: true
+  tfo: false
+  skip-cert-verify: true
+  reality-opts:
+    public-key: GUZMbNjLmGwdtMOqcPguwv5ccpd-dHnEcvGFCmxjP1A
+    short-id: 9dde1fdb
+  servername: itunes.apple.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: itunes.apple.com
+    v2ray-http-upgrade: false
+  udp: true
+- name: US_United States_vless_1511
+  server: 172.235.58.87
+  port: 443
+  type: vless
+  uuid: 6df7893d-5ea1-4f88-80ef-d95c7e19f319
+  tls: true
+  tfo: false
+  skip-cert-verify: true
+  reality-opts:
+    public-key: sFwTyRmivLEnFqKEqqmyP_tYCvPF86g1NEjTiVZFyQg
+    short-id: d9624900
+  servername: itunes.apple.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: itunes.apple.com
+    v2ray-http-upgrade: false
+  udp: true
+- name: US_United States_ss_1514
+  server: 34.247.66.20
+  port: 443
+  type: ss
+  cipher: 2022-blake3-chacha20-poly1305
+  password: c/bwraFtXztWMXYr2+1fnF6F3sfTZSITFRjMt7P1upY=
+  udp: true
+- name: US_United States_vless_1516
+  server: 172.81.96.16
+  port: 443
+  type: vless
+  uuid: 6130c65b-4c30-4837-986e-bcbafed14344
+  tls: true
+  tfo: false
+  flow: xtls-rprx-vision
+  skip-cert-verify: true
+  reality-opts:
+    public-key: L2PXlm7SPJfrbtRYr_AFKBurqhnI3K8HCRa9udBgcxw
+    short-id: 6fe1b8edbe2e29e7
+  servername: www.17173.com
+  client-fingerprint: chrome
+  network: tcp
+  udp: true
+- name: US_United States_vless_1517
+  server: 107.149.126.51
+  port: 443
+  type: vless
+  uuid: 52d0b94b-dc57-4344-9376-4d7c74dde267
+  tls: true
+  tfo: false
+  flow: xtls-rprx-vision
+  skip-cert-verify: true
+  reality-opts:
+    public-key: e1beBiMjrdapDLRqDbOpKDFxJNMc6PsK4jCTNlfIOwU
+    short-id: bd4d01addd9e9d51
+  servername: www.17173.com
+  client-fingerprint: chrome
+  network: tcp
+  udp: true
+- name: US_United States_vless_1518
+  server: 104.192.82.14
+  port: 443
+  type: vless
+  uuid: ce230b1c-49bf-4768-a504-bfef48cbf689
+  tls: true
+  tfo: false
+  flow: xtls-rprx-vision
+  skip-cert-verify: true
+  reality-opts:
+    public-key: k-AA9X2MUfS1okFJce-5Cxv8FR3Jg0WwCpM8rs8Ul1M
+    short-id: 664f6c2dcbea3b3d
+  servername: www.apple.com
+  client-fingerprint: chrome
+  network: tcp
+  udp: true
 - name: US_United States_vmess_164
   server: 173.232.201.35
   type: vmess
@@ -14969,6 +15158,7 @@ proxy-groups:
   - US_United States_vmess_61289
   - US_United States_vmess_61290
   - US_United States_vmess_61291
+  - US_United States_vmess_61292
   - US_United States_vmess_61296
   - US_United States_vmess_61298
   - US_United States_vmess_61299
@@ -15282,7 +15472,7 @@ proxy-groups:
   - US_United States_trojan_62466
   - US_United States_trojan_62467
   - US_United States_trojan_62468
-  - US_United States_ssr_62479
+  - US_United States_ssr_62476
   - US_United States_ssr_62491
   - US_United States_ssr_62493
   - US_United States_ssr_62494
@@ -15776,6 +15966,16 @@ proxy-groups:
   - US_United States_socks5_14434
   - US_United States_http_14435
   - US_United States_http_14436
+  - US_United States_vless_151
+  - US_United States_vless_152
+  - US_United States_vless_153
+  - US_United States_vless_155
+  - US_United States_vless_156
+  - US_United States_vless_1511
+  - US_United States_ss_1514
+  - US_United States_vless_1516
+  - US_United States_vless_1517
+  - US_United States_vless_1518
   - US_United States_vmess_164
 - name: 自动选择
   type: url-test
@@ -16307,6 +16507,7 @@ proxy-groups:
   - US_United States_vmess_61289
   - US_United States_vmess_61290
   - US_United States_vmess_61291
+  - US_United States_vmess_61292
   - US_United States_vmess_61296
   - US_United States_vmess_61298
   - US_United States_vmess_61299
@@ -16620,7 +16821,7 @@ proxy-groups:
   - US_United States_trojan_62466
   - US_United States_trojan_62467
   - US_United States_trojan_62468
-  - US_United States_ssr_62479
+  - US_United States_ssr_62476
   - US_United States_ssr_62491
   - US_United States_ssr_62493
   - US_United States_ssr_62494
@@ -17114,6 +17315,16 @@ proxy-groups:
   - US_United States_socks5_14434
   - US_United States_http_14435
   - US_United States_http_14436
+  - US_United States_vless_151
+  - US_United States_vless_152
+  - US_United States_vless_153
+  - US_United States_vless_155
+  - US_United States_vless_156
+  - US_United States_vless_1511
+  - US_United States_ss_1514
+  - US_United States_vless_1516
+  - US_United States_vless_1517
+  - US_United States_vless_1518
   - US_United States_vmess_164
 rules:
 - DOMAIN,clash.razord.top,DIRECT
