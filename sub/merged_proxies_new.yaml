@@ -38,6 +38,12 @@ proxies:
   server: 64.204.147.180
   type: ss
 - cipher: aes-256-gcm
+  name: US_United States_ss_046
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 172.99.189.26
+  type: ss
+- cipher: aes-256-gcm
   name: US_United States_ss_047
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
@@ -224,7 +230,7 @@ proxies:
   type: trojan
 - alterId: 0
   cipher: auto
-  name: US_United States_vmess_0150
+  name: US_United States_vmess_0149
   network: ws
   port: 443
   server: guanwang.awsno.com
@@ -240,7 +246,7 @@ proxies:
     path: /hls/cctv5phd.m3u8
 - alterId: 0
   cipher: auto
-  name: US_United States_vmess_0151
+  name: US_United States_vmess_0150
   network: ws
   port: 443
   server: 172.67.190.164
@@ -254,26 +260,21 @@ proxies:
     headers:
       Host: guanwang.awsno.com
     path: /hls/cctv5phd.m3u8
-- alpn:
-  - ''
-  alterId: '0'
-  cipher: auto
-  http-opts:
-    headers:
-      Host:
-      - down-cdn.dingtalk.com
-    path:
-    - /x
-  name: US_United States_vmess_0152
-  network: http
-  port: 52080
-  server: 172.245.106.236
-  skip-cert-verify: false
-  tls: false
-  type: vmess
+- client-fingerprint: chrome
+  name: US_United States_trojan_0153
+  network: ws
+  password: Puj01Rc8UcA9IzcFcYOs8KMOhCz6aX2Q
+  port: 443
+  server: 104.21.71.115
+  skip-cert-verify: true
+  sni: libredhistoirechinois.nl.eu.org
+  type: trojan
   udp: true
-  uuid: 069b590d-895b-4707-bf71-7c204c3f6e77
-  xudp: true
+  ws-opts:
+    headers:
+      User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like
+        Gecko) Chrome/47.0.2526.111 Safari/537.36
+    path: /tjwsLhx0SFASG4l9FERJ1g
 - alterId: 0
   cipher: auto
   name: US_United States_vmess_0155
@@ -285,7 +286,7 @@ proxies:
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - cipher: chacha20-ietf-poly1305
-  name: US_United States_ss_0159
+  name: US_United States_ss_0160
   password: FNuzbnTqlBbkSstQ
   port: 8388
   server: 216.36.88.149
@@ -295,7 +296,7 @@ proxies:
   - ''
   alterId: 0
   cipher: auto
-  name: US_United States_vmess_0160
+  name: US_United States_vmess_0161
   network: ws
   port: 443
   server: 104.18.86.131
@@ -311,7 +312,7 @@ proxies:
     path: /vmess-argo
 - alterId: 0
   cipher: auto
-  name: US_United States_vmess_0161
+  name: US_United States_vmess_0162
   port: 1270
   server: 38.91.100.217
   servername: xmfhlpy.com
@@ -324,7 +325,7 @@ proxies:
   - ''
   alterId: 0
   cipher: auto
-  name: US_United States_vmess_0162
+  name: US_United States_vmess_0163
   network: ws
   port: 443
   server: 35.78.243.103
@@ -340,7 +341,7 @@ proxies:
     path: /vmess-argo
 - alterId: 0
   cipher: auto
-  name: US_United States_vmess_0163
+  name: US_United States_vmess_0164
   port: 11371
   server: 45.43.192.24
   servername: xmfhlpy.com
@@ -352,7 +353,7 @@ proxies:
   - ''
   alterId: 0
   cipher: auto
-  name: US_United States_vmess_0164
+  name: US_United States_vmess_0165
   network: ws
   port: 443
   server: 104.19.60.16
@@ -367,18 +368,35 @@ proxies:
       Host: rn.cc1209.sryze.cc
     path: /vmess-argo
 - cipher: chacha20-ietf-poly1305
-  name: US_United States_ss_0165
+  name: US_United States_ss_0166
   password: cr1kkjm8xvfZ9sIt
   port: 8388
   server: 216.36.88.136
   type: ss
   udp: true
-- cipher: aes-256-gcm
-  name: US_United States_ss_1130
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 149.88.107.74
-  type: ss
+- name: US_United States_http_9118
+  server: 23.133.176.14
+  port: 443
+  type: http
+  tls: true
+  skip-cert-verify: true
+  udp: true
+- name: US_United States_http_9134
+  server: 162.243.146.243
+  port: 443
+  type: http
+  username: testuser1
+  password: e4b72b531a2d10900519
+  tls: true
+  skip-cert-verify: true
+  udp: true
+- name: US_United States_http_9136
+  server: 3.224.225.34
+  port: 443
+  type: http
+  tls: true
+  skip-cert-verify: true
+  udp: true
 - type: vless
   name: US_United States_vless_121
   server: 130.17.13.115
@@ -474,6 +492,14 @@ proxies:
   type: hysteria
   up: '11'
   x-toolall-mihomo: true
+- name: US_United States_http_149
+  port: 443
+  server: 154.26.138.241
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  x-toolall-mihomo: true
 - cipher: 2022-blake3-chacha20-poly1305
   name: US_United States_ss_1410
   password: qwIky5VjCT9N0Kg0XC2SV/oE4LLmoj2JgA679xSahxI=
@@ -497,6 +523,17 @@ proxies:
   type: hysteria
   up: '20'
   x-toolall-mihomo: true
+- name: US_United States_http_1415
+  password: ''
+  port: 443
+  server: 172.64.68.89
+  skip-cert-verify: true
+  sub_tag: K001-260618
+  tls: true
+  type: http
+  udp: true
+  username: ''
+  x-toolall-mihomo: true
 - client-fingerprint: ios
   name: US_United States_vless_1418
   network: ws
@@ -510,6 +547,20 @@ proxies:
     headers:
       Host: us5p1.xn--ghq880n3na965a.com
     path: /pq/us5
+  x-toolall-mihomo: true
+- name: US_United States_http_1419
+  port: 443
+  server: 154.26.139.24
+  skip-cert-verify: true
+  tls: true
+  type: http
+- name: US_United States_http_1420
+  port: 443
+  server: 172.64.69.89
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
   x-toolall-mihomo: true
 - alpn:
   - h3
@@ -553,6 +604,12 @@ proxies:
   type: hysteria
   up: '20'
   x-toolall-mihomo: true
+- name: US_United States_http_1432
+  port: 9443
+  server: 38.95.111.226
+  skip-cert-verify: true
+  tls: true
+  type: http
 - alpn:
   - h3
   auth-str: dongtaiwang.com
@@ -574,6 +631,66 @@ proxies:
   type: http
   udp: true
   username: ''
+  x-toolall-mihomo: true
+- name: US_United States_http_14232
+  port: 443
+  server: 154.26.138.244
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  x-toolall-mihomo: true
+- name: US_United States_http_14268
+  port: 443
+  server: 162.217.114.50
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  x-toolall-mihomo: true
+- name: US_United States_http_14269
+  port: 443
+  server: 154.26.138.157
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  x-toolall-mihomo: true
+- name: US_United States_http_14279
+  password: ''
+  port: 443
+  server: 149.36.51.129
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: ''
+  x-toolall-mihomo: true
+- name: US_United States_http_14285
+  password: ''
+  port: 443
+  server: 149.88.21.129
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: ''
+  x-toolall-mihomo: true
+- name: US_United States_http_14297
+  port: 443
+  server: 154.26.139.7
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  x-toolall-mihomo: true
+- name: US_United States_http_14301
+  port: 443
+  server: 154.26.139.29
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
   x-toolall-mihomo: true
 - name: US_United States_http_14304
   password: ''
@@ -597,6 +714,14 @@ proxies:
   server: 144.225.47.161
   type: socks5
   username: Tek2x6av
+- name: US_United States_http_14330
+  port: 443
+  server: 104.168.83.114
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  x-toolall-mihomo: true
 - name: US_United States_http_14332
   password: ''
   port: 9443
@@ -613,6 +738,30 @@ proxies:
   server: 66.80.2.252
   type: socks5
   username: usereb7d
+- name: US_United States_http_14337
+  port: 443
+  server: 154.26.138.78
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  x-toolall-mihomo: true
+- name: US_United States_http_14339
+  port: 443
+  server: 154.26.138.248
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  x-toolall-mihomo: true
+- name: US_United States_http_14343
+  port: 443
+  server: 154.26.139.14
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  x-toolall-mihomo: true
 - alpn:
   - h3
   auth-str: dongtaiwang.com
@@ -634,12 +783,104 @@ proxies:
   type: http
   udp: true
   x-toolall-mihomo: true
+- name: US_United States_http_14349
+  port: 443
+  server: 154.26.138.216
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  x-toolall-mihomo: true
+- name: US_United States_http_14351
+  password: ''
+  port: 443
+  server: 167.88.60.242
+  skip-cert-verify: true
+  sub_tag: K001-260618
+  tls: true
+  type: http
+  udp: true
+  username: ''
+  x-toolall-mihomo: true
+- name: US_United States_http_14352
+  port: 443
+  server: 154.26.138.186
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  x-toolall-mihomo: true
+- name: US_United States_http_14353
+  port: 443
+  server: 154.26.138.246
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  x-toolall-mihomo: true
+- name: US_United States_http_14355
+  port: 443
+  server: 154.26.138.229
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  x-toolall-mihomo: true
+- name: US_United States_http_14364
+  port: 443
+  server: 149.34.248.65
+  skip-cert-verify: true
+  sni: 149.34.248.65
+  tls: true
+  type: http
 - name: US_United States_socks5_14367
   password: sZnD8GTz
   port: 42000
   server: 144.225.47.106
   type: socks5
   username: DJy1T0dt
+- name: US_United States_http_14369
+  port: 443
+  server: 154.26.139.27
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  x-toolall-mihomo: true
+- name: US_United States_http_14372
+  password: ''
+  port: 9443
+  server: 149.88.99.209
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: ''
+  x-toolall-mihomo: true
+- name: US_United States_http_14375
+  port: 443
+  server: 154.26.138.233
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  x-toolall-mihomo: true
+- name: US_United States_http_14376
+  port: 443
+  server: 154.26.138.249
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  x-toolall-mihomo: true
+- name: US_United States_http_14387
+  port: 443
+  server: 154.26.138.253
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  x-toolall-mihomo: true
 - alpn:
   - h3
   auth-str: dongtaiwang.com
@@ -666,6 +907,14 @@ proxies:
   type: hysteria
   up: '11'
   x-toolall-mihomo: true
+- name: US_United States_http_14407
+  port: 443
+  server: 154.26.138.166
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  x-toolall-mihomo: true
 - name: US_United States_socks5_14409
   password: VvUAFi2E
   port: 62000
@@ -682,6 +931,14 @@ proxies:
   server: 144.225.47.8
   type: socks5
   username: Tek2x6av
+- name: US_United States_http_14412
+  port: 443
+  server: 154.26.138.240
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  x-toolall-mihomo: true
 - name: US_United States_socks5_14418
   password: ao3W5ZML
   port: 42000
@@ -700,6 +957,16 @@ proxies:
   server: 72.57.228.87
   type: socks5
   username: UBXich0K
+- name: US_United States_http_14425
+  password: e4b72b531a2d10900519
+  port: 443
+  server: 167.172.172.190
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: testuser1
+  x-toolall-mihomo: true
 - name: US_United States_socks5_14426
   password: tta09q3b
   port: 62000
@@ -816,6 +1083,14 @@ proxies:
       Host: barbered-mattocks.video-streams.org
     v2ray-http-upgrade: false
   udp: true
+- name: US_United States_ss_161
+  server: 64.204.147.189
+  type: ss
+  country: 🇺🇸US
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  delay: 551
 - name: US_United States_ss_163
   server: 38.91.101.118
   type: ss
@@ -832,6 +1107,7 @@ proxy-groups:
   - DIRECT
   - US_United States_ss_011
   - US_United States_ss_034
+  - US_United States_ss_046
   - US_United States_ss_047
   - US_United States_ss_048
   - US_United States_ss_052
@@ -862,18 +1138,20 @@ proxy-groups:
   - US_United States_ss_0140
   - US_United States_trojan_0145
   - US_United States_trojan_0147
+  - US_United States_vmess_0149
   - US_United States_vmess_0150
-  - US_United States_vmess_0151
-  - US_United States_vmess_0152
+  - US_United States_trojan_0153
   - US_United States_vmess_0155
-  - US_United States_ss_0159
-  - US_United States_vmess_0160
+  - US_United States_ss_0160
   - US_United States_vmess_0161
   - US_United States_vmess_0162
   - US_United States_vmess_0163
   - US_United States_vmess_0164
-  - US_United States_ss_0165
-  - US_United States_ss_1130
+  - US_United States_vmess_0165
+  - US_United States_ss_0166
+  - US_United States_http_9118
+  - US_United States_http_9134
+  - US_United States_http_9136
   - US_United States_vless_121
   - US_United States_vless_122
   - US_United States_http_141
@@ -881,29 +1159,59 @@ proxy-groups:
   - US_United States_hysteria_145
   - US_United States_hysteria_146
   - US_United States_hysteria_147
+  - US_United States_http_149
   - US_United States_ss_1410
   - US_United States_hysteria_1414
+  - US_United States_http_1415
   - US_United States_vless_1418
+  - US_United States_http_1419
+  - US_United States_http_1420
   - US_United States_hysteria_1422
   - US_United States_hysteria_1429
   - US_United States_hysteria_1430
+  - US_United States_http_1432
   - US_United States_hysteria_1448
   - US_United States_http_14101
+  - US_United States_http_14232
+  - US_United States_http_14268
+  - US_United States_http_14269
+  - US_United States_http_14279
+  - US_United States_http_14285
+  - US_United States_http_14297
+  - US_United States_http_14301
   - US_United States_http_14304
   - US_United States_socks5_14325
   - US_United States_socks5_14328
+  - US_United States_http_14330
   - US_United States_http_14332
   - US_United States_socks5_14333
+  - US_United States_http_14337
+  - US_United States_http_14339
+  - US_United States_http_14343
   - US_United States_hysteria_14345
   - US_United States_http_14347
+  - US_United States_http_14349
+  - US_United States_http_14351
+  - US_United States_http_14352
+  - US_United States_http_14353
+  - US_United States_http_14355
+  - US_United States_http_14364
   - US_United States_socks5_14367
+  - US_United States_http_14369
+  - US_United States_http_14372
+  - US_United States_http_14375
+  - US_United States_http_14376
+  - US_United States_http_14387
   - US_United States_hysteria_14390
   - US_United States_hysteria_14403
+  - US_United States_http_14407
   - US_United States_socks5_14409
   - US_United States_socks5_14411
+  - US_United States_http_14412
   - US_United States_socks5_14418
   - US_United States_socks5_14423
   - US_United States_socks5_14424
+  - US_United States_http_14425
   - US_United States_socks5_14426
   - US_United States_socks5_14434
   - US_United States_http_14435
@@ -913,6 +1221,7 @@ proxy-groups:
   - US_United States_vless_157
   - US_United States_vless_1512
   - US_United States_vless_1514
+  - US_United States_ss_161
   - US_United States_ss_163
 - name: 自动选择
   type: url-test
@@ -922,6 +1231,7 @@ proxy-groups:
   proxies:
   - US_United States_ss_011
   - US_United States_ss_034
+  - US_United States_ss_046
   - US_United States_ss_047
   - US_United States_ss_048
   - US_United States_ss_052
@@ -952,18 +1262,20 @@ proxy-groups:
   - US_United States_ss_0140
   - US_United States_trojan_0145
   - US_United States_trojan_0147
+  - US_United States_vmess_0149
   - US_United States_vmess_0150
-  - US_United States_vmess_0151
-  - US_United States_vmess_0152
+  - US_United States_trojan_0153
   - US_United States_vmess_0155
-  - US_United States_ss_0159
-  - US_United States_vmess_0160
+  - US_United States_ss_0160
   - US_United States_vmess_0161
   - US_United States_vmess_0162
   - US_United States_vmess_0163
   - US_United States_vmess_0164
-  - US_United States_ss_0165
-  - US_United States_ss_1130
+  - US_United States_vmess_0165
+  - US_United States_ss_0166
+  - US_United States_http_9118
+  - US_United States_http_9134
+  - US_United States_http_9136
   - US_United States_vless_121
   - US_United States_vless_122
   - US_United States_http_141
@@ -971,29 +1283,59 @@ proxy-groups:
   - US_United States_hysteria_145
   - US_United States_hysteria_146
   - US_United States_hysteria_147
+  - US_United States_http_149
   - US_United States_ss_1410
   - US_United States_hysteria_1414
+  - US_United States_http_1415
   - US_United States_vless_1418
+  - US_United States_http_1419
+  - US_United States_http_1420
   - US_United States_hysteria_1422
   - US_United States_hysteria_1429
   - US_United States_hysteria_1430
+  - US_United States_http_1432
   - US_United States_hysteria_1448
   - US_United States_http_14101
+  - US_United States_http_14232
+  - US_United States_http_14268
+  - US_United States_http_14269
+  - US_United States_http_14279
+  - US_United States_http_14285
+  - US_United States_http_14297
+  - US_United States_http_14301
   - US_United States_http_14304
   - US_United States_socks5_14325
   - US_United States_socks5_14328
+  - US_United States_http_14330
   - US_United States_http_14332
   - US_United States_socks5_14333
+  - US_United States_http_14337
+  - US_United States_http_14339
+  - US_United States_http_14343
   - US_United States_hysteria_14345
   - US_United States_http_14347
+  - US_United States_http_14349
+  - US_United States_http_14351
+  - US_United States_http_14352
+  - US_United States_http_14353
+  - US_United States_http_14355
+  - US_United States_http_14364
   - US_United States_socks5_14367
+  - US_United States_http_14369
+  - US_United States_http_14372
+  - US_United States_http_14375
+  - US_United States_http_14376
+  - US_United States_http_14387
   - US_United States_hysteria_14390
   - US_United States_hysteria_14403
+  - US_United States_http_14407
   - US_United States_socks5_14409
   - US_United States_socks5_14411
+  - US_United States_http_14412
   - US_United States_socks5_14418
   - US_United States_socks5_14423
   - US_United States_socks5_14424
+  - US_United States_http_14425
   - US_United States_socks5_14426
   - US_United States_socks5_14434
   - US_United States_http_14435
@@ -1003,6 +1345,7 @@ proxy-groups:
   - US_United States_vless_157
   - US_United States_vless_1512
   - US_United States_vless_1514
+  - US_United States_ss_161
   - US_United States_ss_163
 rules:
 - DOMAIN,clash.razord.top,DIRECT
